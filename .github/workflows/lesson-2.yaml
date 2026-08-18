@@ -3,7 +3,7 @@ name: Lesson 2
 on:
   push:
     branches:
-      - main
+      - lesson-2
 
 jobs:
   build_and_test:
